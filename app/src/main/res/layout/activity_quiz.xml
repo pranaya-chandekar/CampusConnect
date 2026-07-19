@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="College Quiz"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1D9E75"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="How well do you know RBU?"
+            android:textSize="13sp"
+            android:textColor="#999999"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q1. What does RBU stand for?"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup android:id="@+id/rg1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/q1a" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ramdeobaba University"/>
+                <RadioButton android:id="@+id/q1b" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rajiv College of Engineering and Medicine"/>
+                <RadioButton android:id="@+id/q1c" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ram College of Engineering and Management"/>
+                <RadioButton android:id="@+id/q1d" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ramdeobaba Centre of Engineering and Medicine"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q2. In which city is RBU located?"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup android:id="@+id/rg2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/q2a" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Mumbai"/>
+                <RadioButton android:id="@+id/q2b" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Pune"/>
+                <RadioButton android:id="@+id/q2c" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Nagpur"/>
+                <RadioButton android:id="@+id/q2d" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Nashik"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q3. Which university is RBU affiliated to?"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup android:id="@+id/rg3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/q3a" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Mumbai University"/>
+                <RadioButton android:id="@+id/q3b" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="RTM Nagpur University"/>
+                <RadioButton android:id="@+id/q3c" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Pune University"/>
+                <RadioButton android:id="@+id/q3d" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Amravati University"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q4. What is the full form of CSE?"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup android:id="@+id/rg4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/q4a" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Computer Software Engineering"/>
+                <RadioButton android:id="@+id/q4b" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Computer Science and Engineering"/>
+                <RadioButton android:id="@+id/q4c" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Core Systems Engineering"/>
+                <RadioButton android:id="@+id/q4d" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Computational Science and Engineering"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q5. Which semester does SL-II belong to?"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup android:id="@+id/rg5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/q5a" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Semester III"/>
+                <RadioButton android:id="@+id/q5b" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Semester IV"/>
+                <RadioButton android:id="@+id/q5c" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Semester V"/>
+                <RadioButton android:id="@+id/q5d" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Semester II"/>
+            </RadioGroup>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSubmitQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Quiz"
+            android:backgroundTint="#1D9E75"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:padding="14dp"/>
+
+    </LinearLayout>
+</ScrollView>
